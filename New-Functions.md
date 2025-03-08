@@ -14,7 +14,7 @@ def client_solve(
     to_print=True,
     eval_model=None,
 )
-``
+```
 This function will try to solve the given ys in one step on the given client.
 
 **Arguments:**
