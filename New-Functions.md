@@ -19,18 +19,28 @@ This function will try to solve the given ys in one step on the given client.
 
 **Arguments:**
 > args: The arguments given by the terminal.
+
 > task: game24, wordcross, textwriting
+
 > ys: A list containing the thought process.
+
 > step: An int illustrating the step in the inference process.
+
 > api_base, api_key, model: The arguments used to specify the client.
+
 > to_print: Print the inference process on the terminal.
+
 > eval_model: To specify the model used for evaluation.
 
 **Return:**
 > new_ys
+
 > {steps: "infos"}
+
 > lat_dict
+
 > values
+
 > select_new_ys
 
 ## client_solve_wrapper
@@ -41,9 +51,13 @@ def client_solve_wrapper(args, task, current_task, ys, model_dict: dict, step: i
 ```
 **Arguments:**
 > args: The arguments given by the terminal.
+
 > task: game24, wordcross, textwriting
+
 > ys: A list containing the thought process.
+
 > model_dict: A specified dict given the information about the client. The dict's format is:
+
 ```python
 model_list = [
     {
